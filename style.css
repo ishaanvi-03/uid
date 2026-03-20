@@ -1,0 +1,82 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #b0b4c5, #0a0902);
+    text-align: center;
+    color: white;
+}
+
+.card {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+button {
+    padding: 10px;
+    margin: 10px;
+    border: none;
+    background: #667eea;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+button {
+    width: 80%;
+}
+
+input, select {
+    padding: 10px;
+    margin: 10px;
+    width: 80%;
+}
+input:focus {
+    outline: none;
+    border: 2px solid #667eea;
+    box-shadow: 0 0 5px rgba(102,126,234,0.5);
+}
+button:hover {
+    background: #5a67d8;
+    transform: scale(1.05);
+}
+
+.dashboard {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.card-box {
+    background: white;
+    color: black;
+    padding: 20px;
+    width: 250px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.card-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+}
+
+.card-box h3 {
+    margin-bottom: 10px;
+}
+
+.card-box p {
+    font-size: 14px;
+    color: #555;
+}
